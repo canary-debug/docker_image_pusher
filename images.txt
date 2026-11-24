@@ -1,1 +1,1 @@
-nicolaka/netshoot:latest
+nginx:latest
