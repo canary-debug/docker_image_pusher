@@ -1,1 +1,1 @@
-nginx:latest
+elasticsearch:7.10.2
